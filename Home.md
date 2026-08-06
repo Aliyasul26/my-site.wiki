@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -91,7 +92,7 @@
         <!-- Decorative Notes -->
         <div class="music-note text-9xl top-20 left-10 text-amber-200">♪</div>
         <div class="music-note text-8xl bottom-20 right-10 text-amber-200" style="animation-delay: 2s;"></div>
-        <div class="music-note text-7xl top-1/2 right-1/4 text-amber-200" style="animation-delay: 4s;"></div>
+        <div class="music-note text-7xl top-1/2 right-1/4 text-amber-200" style="animation-delay: 4s;">♩</div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -443,3 +444,4 @@
     </script>
 </body>
 </html>
+```
