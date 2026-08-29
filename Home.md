@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -199,12 +200,6 @@
                             <td class="p-6 text-slate-600">17:15–18:15</td>
                             <td class="p-6 text-slate-600">60 мин</td>
                             <td class="p-6 text-slate-600">Сольфеджио 7 кл. ФГТ</td>
-                        </tr>
-                        <tr class="hover:bg-amber-50 transition-colors">
-                            <td class="p-6 font-bold text-slate-800 border-r border-slate-100 align-top" rowspan="1">Среда</td>
-                            <td class="p-6 text-slate-600">17:45–18:25</td>
-                            <td class="p-6 text-slate-600">40 мин</td>
-                            <td class="p-6 text-slate-600">Муз.грамота (подг.кл.)</td>
                         </tr>
                         <tr class="hover:bg-amber-50 transition-colors">
                             <td class="p-6 font-bold text-slate-800 border-r border-slate-100 align-top" rowspan="4">Четверг</td>
@@ -710,3 +705,4 @@
     </script>
 </body>
 </html>
+```
